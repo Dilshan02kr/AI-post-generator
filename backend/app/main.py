@@ -8,6 +8,8 @@ from app.api.routes.history_routes import router as history_router
 from app.core.exception_handlers import register_exception_handlers
 
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title="AI Post Generator API",
     version="1.0.0"
